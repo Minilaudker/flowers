@@ -1,0 +1,18 @@
+body {
+  margin: 0;
+  background: black;
+  color: white;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+canvas {
+  display: block;
+  margin: auto;
+}
+
+.clean-btn {
+  margin: 10px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
